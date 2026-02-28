@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30.225" height="41.492" viewBox="0 0 30.225 41.492">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b3cde5"/>
+      <stop offset="1" stop-color="#5494eb"/>
+    </linearGradient>
+  </defs>
+  <path id="Path_3421" data-name="Path 3421" d="M-1071.319-152.415c4.931,2.565,9.861,4.946,14.01,8.614,2.1,1.86,2.8,4.568,4.005,6.949,4.043,8.018,7.951,16.1,11.917,24.162.3.6.5,1.112-.274,1.554-.889.507-1.338.029-1.783-.632-2.726-4.048-5.495-8.068-8.184-12.14-6.03-9.132-12.641-17.849-18.983-26.758C-1070.948-151.138-1071.472-151.544-1071.319-152.415Z" transform="translate(1071.347 152.415)" fill="url(#linear-gradient)"/>
+</svg>

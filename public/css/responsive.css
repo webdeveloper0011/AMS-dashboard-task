@@ -1,0 +1,121 @@
+/* Mobile Screen CSS  */
+@media (max-width: 767px) {
+
+    /* Header CSS Start  */
+    .mngmntHeader .main-logo-sec {
+        padding-top: 10px;
+    }
+
+    .mngmntHeader {
+        position: relative;
+    }
+
+    .mngmntHeader .brand-logo-sec {
+        padding-top: 80px;
+    }
+
+    .togglemenuSection {
+        padding: 16px;
+    }
+
+    /* side pannel css start  */
+    .sidePanel {
+        position: absolute;
+        width: 277px;
+        top: -11px;
+        box-shadow: 1px 6px 16px 0px rgb(221 221 221);
+    }
+
+    .sidePanel,
+    .sidePanel .leftPanel {
+        width: 277px;
+        height: 100vh;
+    }
+
+    .mngmntHeader {
+        flex-direction: column-reverse;
+        padding-top: 20px;
+    }
+
+    .account-details .userInfo,
+    .account-details .cal-schdule-sec {
+        padding: 0 15px;
+    }
+
+    .account-details .userInformation {
+        padding-left: 15px;
+    }
+
+    .mngmntHeader .main-logo-sec .header-title {
+        flex-grow: 1;
+        text-align: center;
+    }
+
+    .mngmntHeader.side-menu-show {
+        padding-left: 10px;
+    }
+
+    .mainPanel.hide {
+        padding-left: 0 !important;
+    }
+
+    .mainPanel .middleContent {
+        padding-left: 10px;
+    }
+
+    .fatique-que-card {
+        padding: 15px;
+    }
+
+    form.fatigue-detls-form .body-svg-card {
+        margin-bottom: 30px;
+        padding-bottom: 50px;
+    }
+}
+
+/* Tablet CSS Start  */
+@media screen and (max-width: 991px) and (min-width: 768px) {
+
+    /* Side pannel CSS Start  */
+    .sidePanel {
+        position: absolute;
+        width: 307px;
+        box-shadow: 5px 8px 20px 0px rgb(0 0 0 / 55%);
+        top: -15px;
+        overflow: hidden;
+    }
+
+    .sidePanel .leftPanel {
+        width: 307px;
+    }
+
+    /* Side pannel CSS End  */
+    .mngmntHeader.side-menu-show {
+        padding-left: 10px;
+    }
+
+    .mainPanel .middleContent {
+        padding-left: 15px;
+    }
+
+    .mainPanel.hide {
+        padding-left: 0px !important;
+    }
+
+    .ques-box .inline-divider {
+        width: 100% !important;
+    }
+
+    .ques-box .col.inline-divider {
+        width: 100% !important;
+    }
+
+    .fatique-que-card .ques-box .row {
+        flex-direction: column;
+    }
+
+    .fatique-que-card .ques-box .row .inline-divider {
+        text-align: start;
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,1113 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* __________________ */
+@font-face {
+    font-family: 'poppinsregular';
+    src: url('/public/fonts/poppins-regular-webfont.woff2') format('woff2'),
+        url('/public/fonts/poppins-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'poppinsblack';
+    src: url('../poppins-black-webfont.woff2') format('woff2'),
+        url('/public/fonts/poppins-black-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'poppinssemibold';
+    src: url('/public/fonts/Poppins-SemiBold.woff2') format('woff2'),
+        url('/public/fonts/Poppins-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'poppinsbold';
+    src: url('/public/fonts/poppins-bold-webfont.woff2') format('woff2'),
+        url('/public/fonts/poppins-bold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'poppinsextrabold';
+    src: url('/public/fonts/poppins-extrabold-webfont.woff2') format('woff2'),
+        url('/public/fonts/poppins-extrabold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'poppinsextralight';
+    src: url('../fonts/poppins-extralight-webfont.woff2') format('woff2'),
+        url('../fonts/poppins-extralight-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'poppinslight';
+    src: url('../fonts/poppins-light-webfont.woff2') format('woff2'),
+        url('../fonts/poppins-light-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'poppinsmedium';
+    src: url('/public/fonts/poppins-medium-webfont.woff2') format('woff2'),
+        url('/public/fonts/poppins-medium-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+/* ____________ */
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    font-family: 'poppinsregular';
+    font-weight: 500;
+    font-size: 14px;
+    background: #fbfbfb;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+}
+
+a:focus {
+    outline: thin dotted
+}
+
+a:hover,
+a:active {
+    outline: 0;
+}
+
+a:hover {
+    text-decoration: none;
+    color: #393939;
+    transition: all 0.3s;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+ol,
+dd,
+table,
+fieldset,
+address {
+    margin: 0;
+    padding: 0;
+}
+
+
+.comn-btn {
+    display: inline-block;
+    transition: all 0.5s ease-in-out 0s;
+    -webkit-transition: all 0.5s ease-in-out 0s;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    background-color: #5494EB;
+    color: #FFF;
+    border: none;
+    padding: 7px 36px;
+    font-size: 14px;
+    ont-family: 'poppinsmedium';
+}
+
+.comn-btn:before {
+    left: -20px;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%)
+}
+
+.comn-btn:after {
+    right: -20px;
+    -webkit-transform: translate(50%, -50%);
+    transform: translate(50%, -50%)
+}
+
+.comn-btn:before,
+.comn-btn:after {
+    position: absolute;
+    top: 50%;
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: #0D48BE;
+    border-radius: 50%
+}
+
+.comn-btn:after,
+.comn-btn:before {
+    z-index: -1;
+    transition: all 0.5s ease-in-out 0s;
+    -webkit-transition: all 0.5s ease-in-out 0s
+}
+
+.comn-btn:hover {
+    color: #fff;
+    z-index: 1
+}
+
+.comn-btn:hover:before {
+    -webkit-animation: criss-cross-left 0.8s both;
+    animation: criss-cross-left 0.8s both;
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate
+}
+
+.comn-btn:hover:after {
+    -webkit-animation: criss-cross-right 0.8s both;
+    animation: criss-cross-right 0.8s both;
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate
+}
+
+@keyframes criss-cross-left {
+    0% {
+        left: -20px
+    }
+
+    50% {
+        left: 50%;
+        width: 20px;
+        height: 20px
+    }
+
+    100% {
+        left: 50%;
+        width: 500px;
+        height: 375px
+    }
+}
+
+@keyframes criss-cross-right {
+    0% {
+        right: -20px
+    }
+
+    50% {
+        right: 50%;
+        width: 20px;
+        height: 20px
+    }
+
+    100% {
+        right: 50%;
+        width: 375px;
+        height: 375px
+    }
+}
+
+/* Header CSS Start  */
+.mngmntHeader {
+    display: flex;
+    justify-content: space-between;
+    background: #fbfbfb;
+    padding: 0px 30px 0px 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e9e9e9;
+}
+
+.mngmntHeader,
+.mngmntHeader .togglemenuSection {
+    transition: border-radius 0.4s;
+    transition: padding-left 0.4s;
+}
+
+.mngmntHeader.side-menu-show {
+    padding-left: 13%;
+}
+
+.mngmntHeader.side-menu-show,
+.mngmntHeader.side-menu-show .togglemenuSection {
+    border-bottom-left-radius: 0px !important;
+    transition: border-radius 0.4s;
+}
+
+/* Left Menu Toggle CSS Start */
+.togglemenuSection {
+    /* float:left; */
+    height: 100% !important;
+    padding: 22px;
+    border-bottom-left-radius: 26px;
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#topnav-hamburger-icon {
+    height: 24px;
+    width: 17px;
+    position: relative;
+    background: transparent;
+    border-radius: 3px
+}
+
+.hamburger-icon {
+    width: 24px;
+    height: 17px;
+    cursor: pointer;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+.hamburger-icon span {
+    background-color: #000000;
+    position: absolute;
+    border-radius: 2px;
+    -webkit-transition: .2s cubic-bezier(.8, .5, .2, 1.4);
+    transition: .2s cubic-bezier(.8, .5, .2, 1.4);
+    width: 100%;
+    height: 2px;
+    display: block;
+    left: 0
+}
+
+.hamburger-icon span:nth-child(1) {
+    top: 0;
+    width: 100%;
+}
+
+.hamburger-icon span:nth-child(2) {
+    top: 7px;
+}
+
+.hamburger-icon span:nth-child(3) {
+    bottom: 0;
+    width: 100%;
+}
+
+.hamburger-icon.hide {
+    -webkit-transform: rotate(-90deg);
+    transform: rotate(-90deg)
+}
+
+.hamburger-icon.hide span:nth-child(1) {
+    left: 1px;
+    top: 5px;
+    width: 20px;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+    -webkit-transition-delay: 150ms;
+    transition-delay: 150ms
+}
+
+.hamburger-icon.hide span:nth-child(2) {
+    left: 9px;
+    top: -1px;
+    width: 10px;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+    -webkit-transition-delay: 50ms;
+    transition-delay: 50ms
+}
+
+.hamburger-icon.hide span:nth-child(3) {
+    left: 2px;
+    top: 0px;
+    width: 10px;
+    -webkit-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+    -webkit-transition-delay: .1s;
+    transition-delay: .1s
+}
+
+.sidePanel.hide {
+    width: 0%;
+    overflow: hidden;
+}
+
+.mainPanel.hide {
+    padding-left: 13% !important;
+    z-index: 9
+}
+
+.sidePanel,
+.mainPanel.hide {
+    transition: .2s
+}
+
+.hamburger-icon.hide {
+    top: -5px;
+}
+
+/* Left Menu Toggle CSS End */
+/* Logo Area Start */
+
+/* Header CSS End  */
+/* Header User Details Area Start  */
+.mngmntHeader .userDetail i {
+    margin: 0 4px;
+    font-size: 12px;
+    color: #003e69b5;
+}
+
+.mngmntHeader .main-logo-sec {
+    display: flex;
+    align-items: center;
+}
+
+.mngmntHeader .header-title h4.httxt {
+    font-family: 'poppinssemibold';
+    font-size: 16px;
+}
+
+.account-details {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.account-details .userInfo {
+    padding: 0 30px;
+    border-left: 1px solid #e9e9e9;
+    border-right: 1px solid #e9e9e9;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.account-details .calender-btn {
+    color: #000000;
+}
+
+.account-details .cal-schdule-sec {
+    border-left: 1px solid #e9e9e9;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.account-details .userInformation {
+    padding-left: 30px;
+}
+
+.userDetail {
+    display: inline-block;
+    vertical-align: middle;
+    cursor: pointer;
+    color: #fff;
+    position: relative;
+    margin-left: 15px;
+}
+
+.userName {
+    color: #000;
+    margin-bottom: 0;
+    font-size: 0.9375em;
+    line-height: 0.9375em;
+    display: flex;
+    gap: 10px;
+}
+
+.userDetail p#headerUserName {
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.userDetail p.usr-sub-title {
+    color: #D6D6D6;
+}
+
+.user-action-sec {
+    position: absolute;
+    z-index: 99;
+    width: 150px;
+    padding: 12px 0 0;
+    background: #ff000000;
+    top: 13px;
+    display: none;
+}
+
+.user-action-sec {
+    position: absolute;
+    z-index: 99;
+    width: 150px;
+    padding: 12px 0 0;
+    background: #ff000000;
+    top: 13px;
+    display: none;
+}
+
+.user-action-sec:before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 19px;
+    height: 10px;
+    width: 16px;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 7px solid #0e41b3;
+}
+
+.user-action-sec ul {
+    list-style: none;
+    padding: 15px 0;
+    margin: 0;
+    border-radius: 15px;
+    background: #000080;
+}
+
+.mngmntHeader .userDetail:hover .user-action-sec {
+    display: block;
+}
+
+.mngmntHeader .userImgWrap {
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+}
+
+.mngmntHeader .userImg {
+    width: 28px;
+    height: 28px;
+    background: #000000;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    overflow: hidden;
+    display: block;
+}
+
+.mngmntHeader .userInfo a {
+    display: inline-block;
+    color: #000000;
+    font-size: 23px;
+    line-height: 24px;
+    transition: background 0.4s;
+}
+
+.bell {
+    position: relative;
+}
+
+.ringing {
+    -webkit-animation: ring 8s 1s ease-in-out infinite;
+    -webkit-transform-origin: 50% 4px;
+    -moz-animation: ring 8s 1s ease-in-out infinite;
+    -moz-transform-origin: 50% 4px;
+    animation: ring 8s 1s ease-in-out infinite;
+}
+
+.bell .count {
+    position: absolute;
+    top: -4px;
+    right: 1px;
+    background: #5C99EB;
+    font-size: 0;
+    font-family: 'noto_sanssemibold';
+    text-align: center;
+    vertical-align: middle;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    line-height: 16px;
+}
+
+/* Header User Details Area End  */
+
+/* Logo Area End */
+
+/* Main Content CSS Start  */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    background: #fbfbfb;
+    min-height: 100vh;
+}
+
+.main-content {
+    position: relative;
+    display: flex;
+    flex-grow: 1;
+}
+
+/* Left Pannel CSS Start  */
+.sidePanel,
+.mainPanel.hide {
+    transition: .2s;
+}
+
+.sidePanel,
+.leftPanel {
+    width: 220px;
+}
+
+.leftPanel .main-logo-area {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.leftPanel {
+    padding: 20px;
+}
+
+.sidePanel {
+    position: fixed;
+    left: 0%;
+    top: 0;
+    height: 100vh;
+    z-index: 999;
+    background: #ffffff;
+    box-shadow: 0px 0px 18px 0px rgb(201 201 201);
+}
+
+.dashLeftNavSection {
+    position: relative;
+    width: 100% !important;
+}
+
+.dashLeftNavSection .menu-close-sec {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    z-index: 9;
+}
+
+.dashLeftNavSection .menu-close-sec a.main-menu-close {
+    color: #fff;
+    line-height: 30px;
+}
+
+.dashLeftNavSection .menu-close-sec .main-menu-close span {
+    line-height: 32px;
+    font-size: 32px;
+}
+
+.menu-profile-sec {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.menu-profile-sec .profile-img img {
+    background: #fff;
+    border-radius: 100%;
+    padding: 2px;
+}
+
+.menu-profile-sec .profile-info {
+    margin: 15px 0 0;
+}
+
+.menu-profile-sec .profile-link {
+    font-size: 16px;
+    margin-left: 5px;
+    position: absolute;
+    right: -30px;
+    color: #fff;
+}
+
+.menu-profile-sec .profile-info h6 {
+    margin: 0;
+    color: #fff;
+    font-size: 1em;
+    text-align: center;
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+a.profile-lnk {
+    font-size: 0.875em;
+    color: #fff;
+}
+
+.dashboardLeftNav {
+    list-style: none;
+}
+
+.dashboardLeftNav li+li {
+    margin-top: 5px
+}
+
+.dashboardLeftNav li a.active,
+.dashboardLeftNav li a:hover {
+    color: #ffffff;
+    background: #57C3FD;
+    background: linear-gradient(270deg, rgba(87, 195, 253, 1) 0%, rgba(84, 126, 228, 1) 100%);
+}
+
+.dashboardLeftNav li a {
+    display: block;
+    color: #1D1D1D;
+    text-decoration: none;
+    padding: 11px 15px 11px 40px;
+    position: relative;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.dashboardLeftNav li a:before {
+    transition: .3s;
+    width: 24px;
+    height: 24px;
+    background: url(/public/images/icon-sheet.png?t=1772206281256) -139px -36px no-repeat;
+    position: absolute;
+    content: " ";
+    left: 10px;
+    top: 8px;
+}
+
+.dashboardLeftNav li:nth-child(1) a:before {
+    background-position: -7px -10px;
+}
+
+.dashboardLeftNav li:nth-child(2) a:before {
+    background-position: -7px -67px;
+}
+
+.dashboardLeftNav li:nth-child(3) a:before {
+    background-position: -5px -114px;
+}
+
+.dashboardLeftNav li:nth-child(4) a:before {
+    background-position: -4px -165px;
+}
+
+.dashboardLeftNav li:nth-child(5) a:before {
+    background-position: -5px -213px;
+}
+
+.dashboardLeftNav li:nth-child(6) a:before {
+    background-position: -4px -262px;
+}
+
+.dashboardLeftNav li:nth-child(7) a:before {
+    background-position: -5px -313px;
+}
+
+.dashboardLeftNav li:nth-child(1) a:hover:before,
+.dashboardLeftNav li:nth-child(1) a:focus:before,
+.dashboardLeftNav li:nth-child(1) a.active:before {
+    background-position: -45px -10px;
+}
+
+.dashboardLeftNav li:nth-child(2) a:hover:before,
+.dashboardLeftNav li:nth-child(2) a:focus:before,
+.dashboardLeftNav li:nth-child(2) a.active:before {
+    background-position: -44px -67px;
+}
+
+.dashboardLeftNav li:nth-child(3) a:hover:before,
+.dashboardLeftNav li:nth-child(3) a:focus:before,
+.dashboardLeftNav li:nth-child(3) a.active:before {
+    background-position: -44px -114px;
+}
+
+.dashboardLeftNav li:nth-child(4) a:hover:before,
+.dashboardLeftNav li:nth-child(4) a:focus:before,
+.dashboardLeftNav li:nth-child(4) a.active:before {
+    background-position: -42px -165px;
+}
+
+.dashboardLeftNav li:nth-child(5) a:hover:before,
+.dashboardLeftNav li:nth-child(5) a:focus:before,
+.dashboardLeftNav li:nth-child(5) a.active:before {
+    background-position: -44px -213px;
+}
+
+.dashboardLeftNav li:nth-child(6) a:hover:before,
+.dashboardLeftNav li:nth-child(6) a:focus:before,
+.dashboardLeftNav li:nth-child(6) a.active:before {
+    background-position: -44px -262px;
+}
+
+.dashboardLeftNav li:nth-child(7) a:hover:before,
+.dashboardLeftNav li:nth-child(7) a:focus:before,
+.dashboardLeftNav li:nth-child(7) a.active:before {
+    background-position: -43px -313px;
+}
+
+/* Left Pannel CSS End  */
+/* Main Pannel CSS Start  */
+.mainPanel {
+    float: left;
+    width: 100%;
+    position: relative;
+    padding-right: 15px;
+}
+
+.dashboard-section {
+    margin: 20px 0;
+}
+
+.dash-card {
+    background: #fff;
+    padding: 17px;
+    border-radius: 21px;
+    transition: box-shadow 0.6s;
+    box-shadow: 0px 0px 20px 0px rgb(131 131 131 / 42%);
+}
+
+.title-sec {
+    padding: 10px 0 15px;
+}
+
+.title-sec .unerline-title {
+    font-size: 1.5em;
+    margin: 0;
+    padding-bottom: 15px;
+    color: #000;
+    position: relative;
+    font-family: 'noto_sanssemibold';
+}
+
+.title-sec .unerline-title:before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 76px;
+    height: 4px;
+    background: #000080;
+}
+
+/* Main Pannel CSS End  */
+.profile-details label {
+    font-size: 14px;
+    color: #000;
+    font-family: 'noto_sanssemibold';
+}
+
+.profile-details .form-control {
+    font-size: 14px;
+}
+
+.profile-details .form-control:disabled {
+    background: #f4f4f4;
+}
+
+/* Form CSS Start  */
+
+.fatigue-detls-form .card-title {
+    font-family: 'poppinssemibold';
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.fatigue-detls-form label.form-label {
+    color: #000000;
+    font-size: 13px;
+}
+
+.card-body {
+    padding: 15px;
+    z-index: 1;
+    position: relative;
+}
+
+.mainPanel .middleContent {
+    padding: 0 0px 0 63px;
+}
+
+.body-svg-card {
+    position: relative;
+    text-align: center;
+    padding: 0 0 100px 0;
+    width: 94%;
+}
+
+.card-head {
+    margin-bottom: 0px;
+}
+
+.body-svg-card:before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    /* z-index: -1; */
+    background: #FBFBFB;
+    background: linear-gradient(179deg, rgb(251 251 251 / 0%) 34%, rgba(226, 241, 255, 1) 68%);
+    clip-path: ellipse(93% 100% at 50% 0%);
+}
+
+.img-rotator-btn {
+    border: none;
+    position: absolute;
+    bottom: -14px;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    width: fit-content;
+    background: transparent;
+    border-radius: 100%;
+    transition: 0.4s;
+}
+
+.img-rotator-btn:hover,
+.img-rotator-btn:focus {
+    transform: scale(1.2);
+    box-shadow: 0px 4px 18px 0px rgb(183 182 182);
+}
+
+.body-svg-card .man-body {
+    height: 427px;
+}
+
+
+/* Progress Bar start  */
+.range-container {
+    position: relative;
+    width: 100%;
+    font-family: sans-serif;
+}
+
+.range-container .bar-wrapper {
+    position: relative;
+    width: 100%;
+    background: linear-gradient(90deg, #f3b1a5 0%, #f6eb85 50%, #bde4b3 100%);
+    padding: 2px;
+    border-radius: 8px;
+}
+
+.range-container .bar-inner {
+    height: 22px;
+    background: linear-gradient(90deg, #fdf5f4 0%, #fefde8 50%, #f5fcf3 100%);
+    border-radius: 5px;
+    width: 0;
+}
+
+.range-container .pointer {
+    position: absolute;
+    top: 100%;
+    margin-top: 4px;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 12px solid #1a1a1a;
+    pointer-events: none;
+}
+
+.range-container .invisible-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.range-container .labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding: 0 4px;
+    color: #000000;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.fatique-que-card {
+    background: #fff;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+/* Progress Bar End  */
+.inline-divider .form-check-inline+.form-check-inline {
+    padding-left: 43px;
+    position: relative;
+}
+
+.inline-divider .form-check-inline+.form-check-inline:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 77%;
+    width: 1px;
+    background: #d2d2d2;
+}
+
+.ques-box {
+    border-bottom: 1px solid #dbdbdb;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+}
+
+.ques-box .inline-divider {
+    text-align: right;
+}
+
+.fatique-que-card .ques-box+.ques-box {
+    margin: 0;
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+span.error-msg {
+    color: red;
+}
+
+.input-error {
+    border: 1px solid red !important;
+}
+
+.input-error .form-check-input {
+    border-color: red !important;
+}
+
+.form-control.input-error {
+    border-color: red !important;
+}
+
+/* Form CSS End  */
+.end-buttons {
+    display: flex;
+    justify-content: end;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.form-control:focus {
+    box-shadow: 0px 0px 4px 0px rgb(85 149 236);
+}
+
+/* Main Content CSS End  */
+/* Modal CSS Start  */
+.common-modal.show {
+    display: block;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.common-modal .modal-dialog .modal-content {
+    border-radius: 21px;
+    border: none;
+    box-shadow: 0px 0px 13px 0px rgb(0 0 0 / 38%);
+}
+
+.common-modal .modal-footer {
+    justify-content: center;
+    border-top: 0;
+    background: #ddd;
+    border-radius: 0 0 21px 21px;
+    padding: 12px 0;
+}
+
+.common-modal .modal-footer .center-buttons {
+    margin: 0;
+}
+
+.common-modal .modal-header {
+    border: none;
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 15px;
+    z-index: 9;
+}
+
+.common-modal .modal-body {
+    padding: 45px 15px 15px;
+    font-size: 14px;
+    color: #000;
+    text-align: center;
+}
+
+.common-modal .modal-header .btn-close:hover {
+    border-radius: 100%;
+    background: #0d48be;
+    opacity: 9;
+    transition: background 0.4s;
+}
+
+.common-modal .modal-header .btn-close {
+    position: relative;
+    background: none;
+    transition: background 0.4s;
+    border-radius: 100%;
+}
+
+.common-modal .modal-header .btn-close:before {
+    content: "\f00d";
+    position: absolute;
+    font-family: "Font Awesome 6 Free";
+    font-size: 24px;
+    top: -2px;
+    left: 5px;
+    color: #000;
+    font-weight: 900;
+}
+
+.common-modal .modal-header .btn-close:hover:before {
+    color: #fff;
+    opacity: 1;
+}
+
+.common-modal .modal-body p {
+    margin-bottom: 5px;
+}
+
+.common-modal .modal-title {
+    font-size: 24px;
+    font-family: 'poppinssemibold';
+    margin-bottom: 11px;
+}
+
+.common-modal .popup-trip-table {
+    text-align: left;
+}
+
+.common-modal .popup-trip-table tr td {
+    padding: 7px 5px;
+    vertical-align: text-bottom;
+}
+
+.common-modal .popup-trip-table tr:nth-child(odd) {
+    background: #f2f2f2;
+}
+
+.common-modal .popup-trip-table tr td:first-child {
+    width: 60%;
+    font-family: 'poppinsmedium';
+}
+
+.common-modal table.popup-trip-table {
+    margin-top: 30px;
+}
+
+/* Modal CSS End  */
